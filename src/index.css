@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1f4e79;
+  --color-navy-dark: #163a5a;
+  --color-ink: #1c2430;
+  --color-muted: #5c6775;
+  --color-line: #d5dbe3;
+  --color-page: #eef1f4;
+  --color-in: #1f7a4d;
+  --color-in-soft: #e7f6ee;
+  --color-out: #c2410c;
+  --color-out-soft: #fff1e8;
+  --color-warn: #b45309;
+  --color-warn-soft: #fff7e6;
+  --color-danger: #b42318;
+  --color-danger-soft: #fef2f1;
+  --color-info-soft: #eaf2fb;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.06), 0 8px 24px rgb(16 24 40 / 0.06);
+  --shadow-toast: 0 10px 30px rgb(16 24 40 / 0.12), 0 2px 8px rgb(16 24 40 / 0.06);
+  --animate-toast-in: toast-in 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-toast-bar: toast-bar 4s linear forwards;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toast-bar {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.45;
+  }
+
+  button,
+  input {
+    font: inherit;
+  }
+}
